@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yutong Geng — Ph.D. student in Computer Science at Northwestern University, working on online algorithms and combinatorial optimization.">
+  <title>Yutong Geng | Northwestern University</title>
+  <style>
+    :root { --ink:#24232a; --muted:#64636b; --purple:#4e2a84; --line:#e1dfe5; --paper:#fff; --soft:#f6f4f8; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font: 16px/1.72 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; -webkit-font-smoothing:antialiased; }
+    a { color:var(--purple); text-decoration-thickness:1px; text-underline-offset:3px; }
+    a:hover { text-decoration-thickness:2px; }
+    a:focus-visible { outline:2px solid var(--purple); outline-offset:4px; }
+    .wrap { max-width:930px; padding:0 34px; margin:auto; }
+    header { border-top:4px solid var(--purple); border-bottom:1px solid var(--line); }
+    nav { min-height:74px; display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap; }
+    nav .brand { font-size:16px; font-weight:650; color:var(--ink); text-decoration:none; }
+    nav .links { display:flex; flex-wrap:wrap; gap:24px; }
+    nav .links a { color:var(--muted); font-size:14px; text-decoration:none; }
+    nav .links a:hover { color:var(--purple); }
+    main { padding:65px 0 45px; }
+    .intro { display:grid; grid-template-columns: minmax(0,1fr) 178px; gap:48px; align-items:start; }
+    h1,h2 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; letter-spacing:-.025em; line-height:1.18; }
+    h1 { font-size:clamp(38px,6vw,52px); margin:0 0 10px; }
+    .position { font-size:17px; color:var(--muted); margin:0 0 24px; line-height:1.55; }
+    p { margin:0 0 15px; }
+    .intro p:last-child { margin-bottom:0; }
+    .portrait { width:100%; aspect-ratio:4/5; position:relative; margin:5px 0 0; border:1px solid var(--line); background:var(--soft); overflow:hidden; }
+    .portrait .placeholder { position:absolute; inset:0; display:grid; place-content:center; text-align:center; color:#82798c; gap:9px; font-size:13px; }
+    .portrait svg { width:50px; height:50px; margin:auto; stroke:#a29aab; fill:none; stroke-width:1.3; }
+    .portrait img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    section { margin-top:40px; padding-top:29px; border-top:1px solid var(--line); scroll-margin-top:22px; }
+    h2 { font-size:29px; margin:0 0 18px; }
+    h3 { font-size:16px; font-weight:650; margin:0 0 4px; line-height:1.5; }
+    .meta { color:var(--muted); font-size:14px; margin:0 0 7px; }
+    .entry { margin:0 0 22px; }
+    .entry:last-child { margin-bottom:0; }
+    .entry p:last-child { margin-bottom:0; }
+    .note { color:var(--muted); font-size:14px; }
+    dl { display:grid; grid-template-columns:86px minmax(0,1fr); gap:7px 16px; margin:0; }
+    dt { font-weight:600; } dd { margin:0; overflow-wrap:anywhere; }
+    footer { border-top:1px solid var(--line); padding:20px 0 35px; color:var(--muted); font-size:13px; }
+    @media(max-width:600px) { .wrap { padding:0 23px; } nav { padding:17px 0; min-height:unset; } nav .links { gap:16px; } main { padding:38px 0; } .intro { grid-template-columns:minmax(0,1fr); gap:24px; } .portrait { grid-row:1; width:135px; } section { margin-top:30px; padding-top:23px; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><nav aria-label="Main navigation">
+    <a class="brand" href="#home">Yutong Geng</a>
+    <div class="links"><a href="#research">Research</a><a href="#papers">Papers</a><a href="#contact">Contact</a></div>
+  </nav></div></header>
+  <div class="wrap"><main id="home">
+    <div class="intro">
+      <div>
+        <h1>Yutong Geng</h1>
+        <p class="position">Ph.D. Student in Computer Science<br>Northwestern University</p>
+        <p>I am a first-year Ph.D. student in Computer Science at Northwestern University, advised by Professor Samir Khuller. Previously, I studied at Shanghai Jiao Tong University.</p>
+        <p>My research interests lie in theoretical computer science, particularly online algorithms, approximation algorithms, and combinatorial optimization.</p>
+      </div>
+      <figure class="portrait" aria-label="Portrait placeholder">
+        <div class="placeholder"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="8"/><path d="M8 42v-4c0-8 7-13 16-13s16 5 16 13v4"/></svg><span>Photo</span></div>
+        <!-- Place your portrait in the same folder as index.html and name it photo.jpg. -->
+        <img src="photo.jpg" alt="Portrait of Yutong Geng" onerror="this.remove()" />
+      </figure>
+    </div>
+    <section id="research">
+      <h2>Research</h2>
+      <p>I am interested in designing algorithms that make decisions under uncertainty and understanding the trade-offs between solution quality and resource constraints. My current work focuses on online matching with recourse: how to maintain a high-quality matching as new vertices arrive, while limiting the number of changes to previous decisions.</p>
+      <p>More broadly, I am interested in graph algorithms, scheduling, resource allocation, and related problems in algorithm design and analysis.</p>
+    </section>
+    <section id="papers">
+      <h2>Papers &amp; Research Projects</h2>
+      <p class="note">Selected research projects. Publication and preprint links will be added when available.</p>
+      <article class="entry">
+        <h3>Online Matching with Limited Recourse</h3>
+        <p class="meta">Current research</p>
+        <p>Algorithm design and lower bounds for online bipartite matching under constraints on the number of matching changes.</p>
+        <!-- Add links when available: <a href="ACTUAL_PAPER_URL">Paper</a> · <a href="ACTUAL_PREPRINT_URL">Preprint</a> -->
+      </article>
+      <article class="entry">
+        <h3>Online Flow Time Minimization: Tight Bounds for Non-Preemptive Algorithms</h3>
+        <p class="meta">Research project</p>
+        <p>Online scheduling and competitive analysis for non-preemptive algorithms.</p>
+        <!-- Add verified paper or project link here. -->
+      </article>
+      <article class="entry">
+        <h3>Online Bipartite Matching with Reusable Resources and Free Disposal</h3>
+        <p class="meta">Research project · HKUST, Summer 2025</p>
+        <p>Online matching algorithms for reusable resources, with a focus on competitive guarantees and lower bounds.</p>
+        <!-- Add verified paper or project link here. -->
+      </article>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <dl><dt>Email</dt><dd><a href="mailto:yutonggeng2031@u.northwestern.edu">yutonggeng2031@u.northwestern.edu</a></dd>
+      <dt>Office</dt><dd>To be added</dd>
+      <dt>Affiliation</dt><dd>Department of Computer Science<br>Northwestern University<br>Evanston, IL, USA</dd></dl>
+    </section>
+  </main><footer>© 2026 Yutong Geng</footer></div>
+</body>
+</html>
